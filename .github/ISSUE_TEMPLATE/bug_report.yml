@@ -1,0 +1,44 @@
+name: Bug report
+description: Something does not work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not paste credentials, personal data, or private logs. Use synthetic or redacted
+        examples. For a security problem, do not file an issue: open the Security tab and choose
+        "Report a vulnerability".
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag, or the commit if you are on the default branch.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, shell or runtime and its version, and anything else that matters.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands or steps, and the synthetic or redacted input you used.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: Output, errors, or screenshots. Redact anything sensitive.
+    validations:
+      required: true
